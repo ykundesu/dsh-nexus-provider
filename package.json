@@ -1,0 +1,14 @@
+{
+  "name": "dsh-nexus-provider",
+  "version": "0.1.0",
+  "description": "Use Fireworks Nexus in DeepSeek Harness with just an API key: live model list and remaining usage.",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "files": ["index.js", "nexus.js", "cordis.patch.yml"],
+  "scripts": { "test": "node --test" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "peerDependencies": { "@deepseek-ai/dsh-llm-pi-ai": ">=0.3.0-rc.4" },
+  "peerDependenciesMeta": { "@deepseek-ai/dsh-llm-pi-ai": { "optional": true } }
+}

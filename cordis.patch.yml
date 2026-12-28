@@ -1,0 +1,13 @@
+- insert:
+    - id: llm-nexus
+      name: dsh-nexus-provider
+      config:
+        provider: nexus
+        displayName: Nexus
+        apiKeyEnv: NEXUS_API_KEY
+        api: openai-completions
+        baseURL: https://api.fireworks.ai/inference/v1
+        # Placeholder until the live list arrives.
+        models:
+          - id: auto
+            name: Nexus Auto
