@@ -37,6 +37,7 @@
 - 残量は、公式の Nexus CLI も使っている非公開APIから取得します。仕様が変わると表示されなくなることがありますが、モデルはそのまま使えます。
 - 残量を取得できないとき（個人にひも付かないキーなど）は、名前だけの `Nexus` になります。
 - Claude や GPT のモデルを `Nexus Auto` に選ばせるには、Nexus 側に [Provider Key](https://docs.fireworks.ai/nexus/provider-keys.md) の登録が必要です。
+- **本物の Nexus ではまだ確認していません。** 動作確認は模擬APIで行いました。
 - DSH `0.3.0-rc.4`（Web版）で動作を確認しています。それより前のバージョンでは未確認です。
 
 ## アンインストール
@@ -57,3 +58,7 @@ npm test
 | `index.js` | DSH への登録と定期更新 |
 | `cordis.patch.yml` | プロバイダーの設定（接続先、キーの名前） |
 | `test.js` | 模擬APIを使ったテスト |
+
+## ライセンス
+
+[MIT](LICENSE)
